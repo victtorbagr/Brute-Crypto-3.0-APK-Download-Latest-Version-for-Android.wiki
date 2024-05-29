@@ -1,6 +1,7 @@
 Introduction
 Brute Crypto 3.0 is the latest iteration of the popular cryptocurrency mining software, offering enhanced features and performance for Android users. In this guide, we'll explore the capabilities of Brute Crypto 3.0 and provide instructions on how to download and install the latest version on your device.
 1. **Download : [https://modfyp.com/brute-crypto/](https://modfyp.com/brute-crypto/)**
+
 What is Brute Crypto 3.0?
 Brute Crypto 3.0 is a powerful cryptocurrency mining application designed for Android devices. With its user-friendly interface and advanced algorithms, it allows users to mine various cryptocurrencies directly from their smartphones or tablets.
 
